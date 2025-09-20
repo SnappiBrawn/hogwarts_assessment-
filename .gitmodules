@@ -1,0 +1,6 @@
+[submodule "hogwarts_backend"]
+	path = hogwarts_backend
+	url = https://github.com/SnappiBrawn/hogwarts_backend.git
+[submodule "hogwarts_frontend"]
+	path = hogwarts_frontend
+	url = https://github.com/SnappiBrawn/hogwarts_frontend.git
